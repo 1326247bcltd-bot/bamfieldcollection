@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="format-detection" content="telephone=no" />
 <title>The Bamfield Coast Lots — Acreage Lots on Vancouver Island's West Coast</title>
-<meta name="description" content="Thirteen fee-simple acreage lots (1 to 2.3 acres) on South Bamfield Road, near Barkley Sound and the West Coast Trail. From $428,000 CAD. Disclosure Statement filed under REDMA." />
+<meta name="description" content="Thirteen fee-simple acreage lots (1 to 2.3 acres) on South Bamfield Road, near Barkley Sound and the West Coast Trail. From $428,000 + GST. Disclosure Statement filed under REDMA." />
 <meta property="og:title" content="The Bamfield Coast Lots" />
 <meta property="og:description" content="Thirteen fee-simple acreage lots on South Bamfield Road, Bamfield, BC. Disclosure Statement filed October 27, 2026." />
 <meta property="og:image" content="https://bamfieldcoast.com/assets/sunset_orange.jpg" />
@@ -437,6 +438,7 @@
   }
   .tourist-map-figure img {
     width: 100%;
+    height: auto;
     display: block;
     position: relative;
     z-index: 1;
@@ -924,6 +926,7 @@
   }
   .map-wrap img {
     width: 100%;
+    height: auto;
     display: block;
     filter: brightness(1.1) contrast(1.05);
   }
@@ -1332,6 +1335,7 @@
   .lot-table .lot-m2 { font-size: 13px; color: var(--ink-soft); text-align: right; padding-right: 18px; }
   .lot-table .lot-area { width: auto; }
   .lot-table .lot-note { white-space: normal; padding-left: 16px; }
+  .lot-table .lot-price { font-family: 'Fraunces', serif; font-size: 15px; text-align: right; white-space: nowrap; padding-left: 14px; }
   .tag {
     display: inline-block; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase;
     padding: 4px 8px; border-radius: 3px; background: rgba(168,92,60,0.1); color: var(--rust); font-weight: 600;
@@ -1414,9 +1418,12 @@
     .lot-table thead { display: table-header-group; }
     .lot-table tbody td { padding: 10px 4px; }
     .lot-table .lot-m2 { display: none; }
+    .lot-table .lot-price { font-size: 13.5px; padding-left: 8px; }
+    .lot-table .lot-note .tag { font-size: 9px; padding: 3px 6px; }
     .lot-table thead th.m2 { display: none; }
     .hero-actions .btn { padding: 14px 22px; }
     .g-detail1, .g-detail2, .g-detail3 { grid-column: span 6; }
+    .lots-display { grid-template-columns: 1fr; gap: 40px; }
   }
 </style>
 </head>
@@ -1463,7 +1470,7 @@
       </div>
       <div>
         <small>From</small>
-        <p>$428,000 CAD<sup style="font-size:12px;">*</sup></p>
+        <p>$428,000 + GST</p>
       </div>
     </div>
     <div class="hero-actions">
@@ -1749,7 +1756,7 @@
         <p>All thirteen lots are fee simple and registered under Plan EPP141779, with titles issued April 20, 2026 and no mortgages or liens on title. Each is zoned RA2 (Acreage Residential) for one single-family dwelling, home occupations, and accessory buildings.</p>
         <div class="price-from">
           <span class="price-from-label">From</span>
-          <span class="price-from-value">$428,000<sup>*</sup></span>
+          <span class="price-from-value">$428,000<sup> + GST</sup></span>
         </div>
       </div>
     </div>
@@ -1769,32 +1776,33 @@
               <th>Lot</th>
               <th class="m2" style="text-align:right; padding-right:18px;">Hectares</th>
               <th style="text-align:right;">Acres</th>
+              <th class="pr" style="text-align:right;">Price + GST</th>
               <th style="text-align:left; padding-left:16px;">On title</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td class="lot-num">01</td><td class="lot-m2">0.405</td><td class="lot-area">1.001</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">02</td><td class="lot-m2">0.405</td><td class="lot-area">1.001</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">03</td><td class="lot-m2">0.430</td><td class="lot-area">1.063</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">04</td><td class="lot-m2">0.430</td><td class="lot-area">1.063</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">05</td><td class="lot-m2">0.557</td><td class="lot-area">1.376</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">06</td><td class="lot-m2">0.914</td><td class="lot-area">2.259</td><td class="lot-note"><span class="tag green">Shared driveway</span></td></tr>
-            <tr><td class="lot-num">07</td><td class="lot-m2">0.763</td><td class="lot-area">1.885</td><td class="lot-note"><span class="tag green">Shared driveway</span></td></tr>
-            <tr><td class="lot-num">08</td><td class="lot-m2">0.489</td><td class="lot-area">1.208</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">09</td><td class="lot-m2">0.416</td><td class="lot-area">1.028</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">10</td><td class="lot-m2">0.431</td><td class="lot-area">1.065</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">11</td><td class="lot-m2">0.405</td><td class="lot-area">1.001</td><td class="lot-note"></td></tr>
-            <tr><td class="lot-num">12</td><td class="lot-m2">0.406</td><td class="lot-area">1.003</td><td class="lot-note"><span class="tag">CMT covenant</span></td></tr>
-            <tr><td class="lot-num">13</td><td class="lot-m2">0.406</td><td class="lot-area">1.003</td><td class="lot-note"><span class="tag">CMT covenant</span></td></tr>
+            <tr><td class="lot-num">01</td><td class="lot-m2">0.405</td><td class="lot-area">1.001</td><td class="lot-price">$428,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">02</td><td class="lot-m2">0.405</td><td class="lot-area">1.001</td><td class="lot-price">$428,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">03</td><td class="lot-m2">0.430</td><td class="lot-area">1.063</td><td class="lot-price">$428,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">04</td><td class="lot-m2">0.430</td><td class="lot-area">1.063</td><td class="lot-price">$428,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">05</td><td class="lot-m2">0.557</td><td class="lot-area">1.376</td><td class="lot-price">$459,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">06</td><td class="lot-m2">0.914</td><td class="lot-area">2.259</td><td class="lot-price">$612,000</td><td class="lot-note"><span class="tag green">Shared driveway</span></td></tr>
+            <tr><td class="lot-num">07</td><td class="lot-m2">0.763</td><td class="lot-area">1.885</td><td class="lot-price">$545,000</td><td class="lot-note"><span class="tag green">Shared driveway</span></td></tr>
+            <tr><td class="lot-num">08</td><td class="lot-m2">0.489</td><td class="lot-area">1.208</td><td class="lot-price">$449,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">09</td><td class="lot-m2">0.416</td><td class="lot-area">1.028</td><td class="lot-price">$428,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">10</td><td class="lot-m2">0.431</td><td class="lot-area">1.065</td><td class="lot-price">$428,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">11</td><td class="lot-m2">0.405</td><td class="lot-area">1.001</td><td class="lot-price">$428,000</td><td class="lot-note"></td></tr>
+            <tr><td class="lot-num">12</td><td class="lot-m2">0.406</td><td class="lot-area">1.003</td><td class="lot-price">$428,000</td><td class="lot-note"><span class="tag">CMT covenant</span></td></tr>
+            <tr><td class="lot-num">13</td><td class="lot-m2">0.406</td><td class="lot-area">1.003</td><td class="lot-price">$428,000</td><td class="lot-note"><span class="tag">CMT covenant</span></td></tr>
           </tbody>
         </table>
         <div class="lot-legend">
-          <div><span class="tag green">Shared driveway</span>Lots 6 and 7 share a common driveway from South Bamfield Road under reciprocal easements. Owners split upkeep 50/50, each carries at least $2,000,000 liability insurance naming the other, and a buyer on resale must assume these obligations.</div>
+          <div><span class="tag green">Shared driveway</span>Lots 6 and 7 share a common driveway from South Bamfield Road under reciprocal easements. Owners split upkeep 50/50, each carries at least $2,000,000 liability insurance naming the other, and a buyer on resale must assume these obligations. <strong>Lots 6 and 7 are also available together as a package — pricing available on request.</strong></div>
           <div><span class="tag">CMT covenant</span>Lots 12 and 13 each contain a small protected area (69.0 m² and 212.8 m²) around culturally modified trees. No construction or ground disturbance is allowed in those areas, and the covenant passes to each future owner.</div>
         </div>
       </div>
     </div>
-    <div class="price-note reveal">* Starting price. Pricing and availability are subject to change; contact the listing brokerage for current pricing on each lot. Lot areas are as shown on registered subdivision Plan EPP141779.</div>
+    <div class="price-note reveal">List prices in Canadian dollars, plus GST. Prices and availability are subject to change without notice; contact the listing brokerage to confirm current pricing. Lot areas are as shown on registered subdivision Plan EPP141779.</div>
   </div>
 </section>
 
@@ -1913,7 +1921,7 @@
       </div>
       <div class="stat">
         <div class="value">$428<sup>K</sup></div>
-        <div class="label">Starting Price<br/>CAD*</div>
+        <div class="label">Starting Price<br/>CAD + GST</div>
       </div>
       <div class="stat">
         <div class="value">RA2</div>
