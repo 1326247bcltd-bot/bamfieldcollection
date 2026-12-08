@@ -23,9 +23,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link href="/assets/fonts/fonts.css" rel="stylesheet" />
 <script>document.documentElement.classList.add('js');</script>
 <style>
   :root {
@@ -1403,6 +1401,8 @@
   .g-detail1, .g-detail2, .g-detail3 { grid-column: span 4; }
   /* Progressive enhancement: content is visible without JS */
   html:not(.js) .reveal { opacity: 1; transform: none; }
+  .skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:#1f3328;color:#fff;padding:10px 16px;border-radius:4px;text-decoration:none;font-size:14px;}
+  .skip-link:focus{top:12px;}
   @media (prefers-reduced-motion: reduce) {
     .hero-bg { animation: none; }
     .reveal { opacity: 1 !important; transform: none !important; transition: none; }
@@ -1440,6 +1440,7 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#lots">Skip to the lots</a>
 
 <nav id="nav">
   <a href="#top" class="nav-mark" style="text-decoration:none;">
@@ -2032,6 +2033,11 @@
   toggle.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
     toggle.setAttribute('aria-expanded', open);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && nav.classList.contains('open')) {
+      nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); toggle.focus();
+    }
   });
   document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
     nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
